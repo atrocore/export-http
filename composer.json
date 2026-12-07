@@ -3,7 +3,7 @@
   "default": "",
   "require": {
     "atrocore/core": "^3.0",
-    "atrocore/export": "^2.0"
+    "atrocore/export": "^2.0.3"
   },
   "conflict": {
     "atrocore/pim": "<1.8.3"
